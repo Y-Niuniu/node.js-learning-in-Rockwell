@@ -22,3 +22,4 @@ readable.pipe(res);
 server.listen(8000,'192.168.102.224',()=>{
     console.log('Litening...');
 });
+console.log('Server started on port 8000');
