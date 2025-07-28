@@ -5,5 +5,5 @@ This project is about a learing test project
 ```
 git add .
 git commit -m "commit message"
-git push origin main
+git push -u
 ```
