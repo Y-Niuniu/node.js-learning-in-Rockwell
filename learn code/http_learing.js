@@ -52,6 +52,9 @@ const sever = http.createServer((req, res) => {
     if (pathName === '/' || pathName === '/overview') {
         res.writeHead(200, {
             'Content-Type': 'text/html'
+            
+
+
         });
         res.end(tempOverview);
     } else if (pathName === '/product') {
