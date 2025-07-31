@@ -41,6 +41,6 @@ server.on("close", () => {
   console.log("Server closed");
 });
 
-server.listen(8000, "127.0.0.1", () => {
+server.listen(8000, "192.168.102.224", () => {
   console.log("Waiting for requests...");
 });
